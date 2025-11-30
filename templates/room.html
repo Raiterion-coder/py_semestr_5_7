@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Оформление каюты</h2>
+<table class="table table-bordered">
+    <tr>
+        <th>Цвет стен</th>
+        <th>Эмблема</th>
+    </tr>
+    <tr>
+        <td>
+            {% if sex == 'male' %}
+                <div style="background-color: #6495ED; width: 200px; height: 200px; border: 1px solid #000;"></div>
+            {% else %}
+                <div style="background-color: #FFB6C1; width: 200px; height: 200px; border: 1px solid #000;"></div>
+            {% endif %}
+        </td>
+        <td>
+            {% if age < 21 %}
+                <div style="width: 200px; height: 200px; border: 1px solid #000; display: flex; align-items: center; justify-content: center; background-color: #f8f9fa; position: relative;">
+                    <div style="width: 100px; height: 100px; background-color: #FFD700; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold;">
+                        Ю
+                    </div>
+                </div>
+            {% else %}
+                <div style="width: 200px; height: 200px; border: 1px solid #000; display: flex; align-items: center; justify-content: center; background-color: #f8f9fa; position: relative;">
+                    <div style="width: 100px; height: 100px; background-color: #4682B4; border-radius: 0; display: flex; align-items: center; justify-content: center; font-weight: bold; color: white;">
+                        В
+                    </div>
+                </div>
+            {% endif %}
+        </td>
+    </tr>
+</table>
+{% endblock %}

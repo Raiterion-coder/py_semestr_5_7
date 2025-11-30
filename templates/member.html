@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+    {% if random_mode %}
+        {# Случайный выбор с помощью фильтров Jinja2 #}
+        {% set random_member = members | random %}
+        <h2>{{ random_member.name }} {{ random_member.surname }}</h2>
+        <img src="/members/photo/{{ random_member.photo }}" width="200">
+        <p>{{ random_member.skills | sort | join(', ') }}</p>
+    {% else %}
+        <h2>{{ member.name }} {{ member.surname }}</h2>
+        <img src="/members/photo/{{ member.photo }}" width="200">
+        <p>{{ member.skills | sort | join(', ') }}</p>
+    {% endif %}
+{% endblock %}

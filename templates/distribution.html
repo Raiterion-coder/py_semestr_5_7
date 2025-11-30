@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block content %}
+{% for m in members %}
+<p>{{ m.name }} {{ m.surname }} - Каюта № {{ loop.index }}{% if loop.first %} - капитан корабля{% endif %}</p>
+{% endfor %}
+{% endblock %}

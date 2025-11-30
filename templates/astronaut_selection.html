@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% block content %}
+<form method="post" enctype="multipart/form-data">
+{{ form.hidden_tag() }}
+{{ form.surname.label }} {{ form.surname() }}<br>
+{{ form.name.label }} {{ form.name() }}<br>
+{{ form.email.label }} {{ form.email() }}<br>
+{{ form.education.label }} {{ form.education() }}<br>
+{{ form.profession.label }} {{ form.profession() }}<br>
+{{ form.sex.label }} {{ form.sex() }}<br>
+{{ form.motivation.label }} {{ form.motivation() }}<br>
+{{ form.ready.label }} {{ form.ready() }}<br>
+{{ form.photo.label }} {{ form.photo() }}<br>
+{{ form.submit() }}
+</form>
+{% endblock %}
